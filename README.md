@@ -13,7 +13,7 @@ A repository tracking my Python journey — starting with small learning exercis
 
 ### games/
 
-- **[Number Guessing Game](./games/number-guessing-game/)** — my first Python project. A CLI number guessing game used to get comfortable with randomisation, input validation, and loop structures.
+- **[Number Guessing Game](./games/number-guessing-game/)** — my first Python project, written with my son. A CLI number guessing game used to get comfortable with randomisation, input validation, and loop structures.
 
 ### scripting/
 
@@ -28,3 +28,7 @@ Building out over time as I work through real scripting needs. Planned work incl
 ## Mirror
 
 This repository is mirrored to [Codeberg](https://codeberg.org/fionnlinux/python-projects).
+
+## Author
+
+[fionnlinux](https://github.com/fionnlinux) — learning Python in public. Corrections welcome.
