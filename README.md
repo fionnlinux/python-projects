@@ -1,34 +1,39 @@
 # Python Projects
 
-A repository tracking my Python journey — starting with small learning exercises and building toward practical scripting and automation work as my skills develop.
+Small Python programs from when I first started learning to code.
+Right now I'm focused on Bash and Rust, so this repo isn't active,
+but it stays up as a record of where I started.
 
 ## Structure
 
-| Directory | Purpose | Status |
-| :--- | :--- | :--- |
-| [`games/`](./games/) | Learning exercises — logic, control flow, input handling | Active |
-| [`scripting/`](./scripting/) | System administration and automation scripts | In progress |
+| Directory | What's in it |
+| :--- | :--- |
+| [`games/`](./games/) | Small games for learning the basics |
 
 ## Projects
 
 ### games/
 
-- **[Number Guessing Game](./games/number-guessing-game/)** — my first Python project, written with my son. A CLI number guessing game used to get comfortable with randomisation, input validation, and loop structures.
+- **[Number Guessing Game](./games/number-guessing-game/)**: my first
+  Python project, written with my son. A command-line game where you
+  guess a random number, which taught me about random numbers,
+  checking input and loops.
 
-### scripting/
+## Usage
 
-Building out over time as I work through real scripting needs. Planned work includes system administration utilities, API integration, and general automation scripts that compound with my Bash and Linux work.
+Each project runs with Python 3 from its own folder:
+
+```bash
+cd games/number-guessing-game
+python3 dads-number-guessing-game.py
+```
 
 ## Environment
 
 - **Language:** Python 3
-- **Editor:** Vim
-- **OS:** Fedora KDE (daily driver), AlmaLinux (scripting and automation)
+- **OS:** Fedora KDE
 
 ## Mirror
 
-This repository is mirrored to [Codeberg](https://codeberg.org/fionnlinux/python-projects).
-
-## Author
-
-[fionnlinux](https://github.com/fionnlinux) — learning Python in public. Corrections welcome.
+This repository is mirrored to
+[Codeberg](https://codeberg.org/fionnlinux/python-projects).
