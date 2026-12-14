@@ -1,10 +1,14 @@
 # Dad's Number Guessing Game
 
-A simple number guessing game written in Python as a first project.
+A simple number guessing game in Python, my first project, written
+with my son.
 
 ## What it does
 
-Generates a random number between 1 and 100 and prompts the player to guess it. Gives higher or lower hints after each guess, tracks attempts, and rates performance at the end. Validates input so non-numeric entries don't crash the game.
+Picks a random number between 1 and 100 and asks the player to guess
+it. After each guess it says higher or lower, counts the attempts, and
+rates how you did at the end. It checks the input, so typing letters
+instead of a number doesn't crash the game.
 
 ## Running it
 
@@ -25,4 +29,4 @@ Requires Python 3.
 
 ## Status
 
-Work in progress — will be extended over time.
+Finished. It stays as it is, as a record of my first program.
