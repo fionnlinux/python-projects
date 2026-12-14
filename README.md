@@ -1,14 +1,9 @@
-# Python Projects
-
-Small Python programs from when I first started learning to code.
-Right now I'm focused on Bash and Rust, so this repo isn't active,
-but it stays up as a record of where I started.
-
 ## Structure
 
 | Directory | What's in it |
 | :--- | :--- |
 | [`games/`](./games/) | Small games for learning the basics |
+| [`scripting/`](./scripting/) | Small scripts for checking things on Linux |
 
 ## Projects
 
@@ -19,21 +14,8 @@ but it stays up as a record of where I started.
   guess a random number, which taught me about random numbers,
   checking input and loops.
 
-## Usage
+### scripting/
 
-Each project runs with Python 3 from its own folder:
-
-```bash
-cd games/number-guessing-game
-python3 dads-number-guessing-game.py
-```
-
-## Environment
-
-- **Language:** Python 3
-- **OS:** Fedora KDE
-
-## Mirror
-
-This repository is mirrored to
-[Codeberg](https://codeberg.org/fionnlinux/python-projects).
+- **[System Health Check](./scripting/system-health-check/)**: checks
+  disk and memory usage by running `df` and `free` from Python and
+  pulling the numbers out with regex.
